@@ -1,5 +1,5 @@
 Hello, I want to test your great work.
-but,I can not found xcode project for making 3libs.
+but,I can not find xcode project for making 3libs.
 
 please check this repo.
 
